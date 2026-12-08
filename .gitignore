@@ -1,0 +1,17 @@
+# build outputs
+*.exe
+*.o
+*.out
+__pycache__/
+*.pyc
+# Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.sof
+*.qws
